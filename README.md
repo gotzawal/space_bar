@@ -36,6 +36,7 @@ Her voice is our own text-to-speech, and you can try it by itself: **[type any E
 - [She gets to know you](#she-gets-to-know-you)
 - [What it stands on](#what-it-stands-on)
 - [Where this is going](#where-this-is-going)
+- [License](#license)
 
 ## What she is made of
 
@@ -175,4 +176,15 @@ We count anonymous steps, like how many people answer her. Nothing you type or s
 - Language model: paraphrase-MiniLM-L3-v2 by Nils Reimers and Iryna Gurevych, UKP Lab, Apache-2.0
 - Her voice is synthetic. It starts from public recordings of the speaker "slt" in CMU ARCTIC and is not that speaker's voice. How she sounds when she's glad, sad or angry was learned from two performers in EmoV-DB, which **may be used for non-commercial purposes only**.
 
-The full notices are in [NOTICE.txt](NOTICE.txt). Everything not listed there is ours, and all rights are reserved for now.
+The full notices are in [NOTICE.txt](NOTICE.txt).
+
+## License
+
+This demo is under [CC BY-NC 4.0](LICENSE). You may share it and change it, as long as you
+
+- **credit it**: "Space Bar by gotzawal", with a link to this repository, and say what you changed,
+- **don't use it commercially.**
+
+That covers what we made for the demo: the character, her voice, her movements, her lines, the bar and the code of the talk. It doesn't cover the full game, or the systems that made her, which are not in here.
+
+Parts by others keep their own terms. The player in `assets/` is under AGPL-3.0, for example, and the emotions in her voice come under EmoV-DB's own non-commercial terms. They are all in [NOTICE.txt](NOTICE.txt).
