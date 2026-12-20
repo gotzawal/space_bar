@@ -16,6 +16,8 @@
 <p align="center">
   <a href="https://gotzawal.github.io/space_bar/"><strong>Step inside</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://gotzawal.github.io/morglay_test/tts/">Try her voice</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/gotzawal/morglay">Engine Source</a><br>
   <sub>Runs on the Morglay engine, in your browser. About 12 MB, nothing to install.</sub>
 </p>
@@ -25,6 +27,8 @@
 **At its heart is technology for bringing one character to life.** To seem alive, she has to understand you, have something to say, and mean it. Then her voice, her face and her whole body have to show it in the same moment. We found a way to do all of that in one browser tab. There is no server behind her, and what you type never leaves the page.
 
 Type whatever you like. The lines in blue are only examples.
+
+Her voice is our own text-to-speech, and you can try it by itself: **[type any English text and hear her say it](https://gotzawal.github.io/morglay_test/tts/)**. That page has her plain voice. Her feelings are only in the bar.
 
 - [What she is made of](#what-she-is-made-of)
 - [Her voice, her acting and her looks are baked](#her-voice-her-acting-and-her-looks-are-baked)
