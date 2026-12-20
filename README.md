@@ -18,11 +18,13 @@
   &nbsp;·&nbsp;
   <a href="https://gotzawal.github.io/morglay_test/tts/">Try her voice</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/gotzawal/morglay">Engine Source</a><br>
+  <a href="https://github.com/gotzawal/morglay">Engine Source</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@gotzawal"><strong>Follow on YouTube</strong></a><br>
   <sub>Runs on the Morglay engine, in your browser. About 12 MB, nothing to install.</sub>
 </p>
 
-![She answers you across the bar. Behind her are the sea and a black hole, and the talk hangs in the air above a small glowing globe.](pictures/talk.jpg)
+![She stands at the bar, with the sea and a black hole behind her. Beside her, the talk hangs in the air over a small glowing globe.](pictures/cover.jpg)
 
 **At its heart is technology for bringing one character to life.** To seem alive, she has to understand you, have something to say, and mean it. Then her voice, her face and her whole body have to show it in the same moment. We found a way to do all of that in one browser tab. There is no server behind her, and what you type never leaves the page.
 
@@ -31,6 +33,7 @@ Type whatever you like. The lines in blue are only examples.
 Her voice is our own text-to-speech, and you can try it by itself: **[type any English text and hear her say it](https://gotzawal.github.io/morglay_test/tts/)**. That page has her plain voice. Her feelings are only in the bar.
 
 - [What she is made of](#what-she-is-made-of)
+- [We can make characters like her in large numbers](#we-can-make-characters-like-her-in-large-numbers)
 - [Her voice, her acting and her looks are baked](#her-voice-her-acting-and-her-looks-are-baked)
 - [How she understands you](#how-she-understands-you)
 - [She gets to know you](#she-gets-to-know-you)
@@ -55,6 +58,14 @@ Each part takes its cue from the ones above it, so a single thought goes all the
 When we asked her what she drinks, she said "Whiskey," quite at ease. Then she turned shy. "It's warm milk. He put it in a whiskey glass. Don't tell the others." One finger went up for the whiskey glass, and a hand covered her mouth at the end.
 
 Nobody animated that. Ask her again and she'll do it differently.
+
+## We can make characters like her in large numbers
+
+Her face, her hair, her clothes and all 75 of her gestures are **procedurally generated**. Nobody sculpted, sewed or animated them by hand. Our own tools made them, on top of a free base body.
+
+Her voice was made the same way. Nobody recorded her lines in a studio. Our speech engine shaped a new voice for her, starting from public recordings, and it says any English sentence you give it.
+
+An open world needs a lot of people, and this is how we get them. Another face, another haircut, other clothes, another way of moving or another voice is a new set of choices for the same tools. So we can **mass-produce characters** and still give each one a look, a voice and a body language of their own.
 
 ## Her voice, her acting and her looks are baked
 
@@ -143,13 +154,13 @@ The whole scene comes with it as an example. [Open the editor](https://gotzawal.
 
 We're opening the door of the bar.
 
-This demo is one room and one guest. The full game is planned as an open world, with more characters, more places and combat, and you will enter it the same way, by following a link. We think that can work because one more person weighs so little. Her lines, her voice and her body language come to less than 1 MB together, and the model that understands you is shared by everyone in the world. The code that runs a conversation doesn't know who she is: a character is a folder. So a station full of people who hear you, talk back and remember you doesn't need a room full of servers. It needs a few more megabytes.
+This demo is one room and one guest. The full game is planned as an open world, with more characters, more places and combat, and you will enter it the same way, by following a link. We think that can work because one more person weighs so little. Her lines, her voice and her body language come to less than 1 MB together, and the model that understands you is shared by everyone in the world. The code that runs a conversation doesn't know who she is: a character is a folder. So a station full of people who hear you, talk back and remember you doesn't need a room full of servers. It needs a few more megabytes, and the tools that made her can make the people.
 
 She'll tell you about the dock, the long corridor, and the place that does noodles. We'd like you to walk there.
 
 Twelve guests got the closing notice. So far you've met one.
 
-**Star or watch this repository** to hear when the next door opens.
+**Please follow [gotzawal on YouTube](https://www.youtube.com/@gotzawal)** to see the next characters and places as we make them. Star or watch this repository to hear when the next door opens.
 
 ## Run it yourself
 
