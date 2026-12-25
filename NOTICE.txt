@@ -15,6 +15,8 @@ The voice on this page is synthetic. No recording is included.
 voice.bin   A modified voice: numbers derived from the recordings of the speaker "slt" in the
             CMU ARCTIC databases (John Kominek and Alan W Black, Carnegie Mellon University, 2003),
             then changed to sound younger and huskier than the speaker. It is not the speaker's voice.
+            How she sounds when she feels something, and her sighs, laughs and hums, come from our own speech engine;
+            no actor's recording was used for them.
 words.bin   The CMU Pronouncing Dictionary, repacked. Words the reader works out by itself are left out.
 
 Their notices follow.
@@ -81,24 +83,6 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-========================================================================
-How she sounds when she feels something (in talk/parts/voice.bin)
-========================================================================
-
-How the voice runs when she is glad, sad, angry, surprised or displeased: numbers derived from the recordings of two
-performers ("SAM" and "BEA") in EmoV-DB, the Emotional Voices Database (Adaeze Adigwe, Noe Tits, Kevin El Haddad,
-Sarah Ostadabbas and Thierry Dutoit, 2018), applied to a voice that is neither of theirs. No recording is included.
-Non-commercial purposes only: their terms follow.
-
-========================================================================
-EmoV-DB
-========================================================================
-
-By downloading or using the EmoV-DB Dataset, you are agreeing to the “Non-commercial Purposes” condition. “Non-commercial Purposes” means research, teaching, scientific publication and personal experimentation. Non-commercial Purposes include use of the Dataset to perform benchmarking for purposes of academic or applied research publication. Non-commercial Purposes does not include purposes primarily intended for or directed towards commercial advantage or monetary compensation, or purposes intended for or directed towards litigation, licensing, or enforcement, even in part. EmoV-DB dataset is provided as-is, is experimental in nature, and not intended for use by, with, or for the diagnosis of human subjects for incorporation into a product.
-
-If you wish to make use of the EmoV-DB Dataset for Commercial Purpose, please contact Prof. Sarah Ostadabbas
-https://coe.northeastern.edu/people/ostadabbas-sarah/
 
 ========================================================================
 What she understands (talk/parts/ear.bin)

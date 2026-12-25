@@ -19,8 +19,8 @@ body{font:17px/1.5 Georgia,"Iowan Old Style","Times New Roman",serif;color:var(-
 .drawn .foot .small{color:var(--ink);text-shadow:0 0 3px var(--night),0 1px 8px var(--night)}
 .chip{position:relative;cursor:pointer;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:4px;padding:6px}.chip input{position:absolute;inset:0;opacity:0;font-size:0;cursor:pointer}
 .chip:focus-within{outline:2px solid var(--lamp)}
-#over{position:fixed;inset:0 0 auto;height:100dvh;z-index:4;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .2s}
-.found #over{opacity:1;visibility:visible}
+#over{position:fixed;inset:0 0 auto;height:100dvh;z-index:6;pointer-events:none}
+#over>:is(#beam,#words){visibility:hidden}.found #over>:is(#beam,#words){visibility:visible}
 #beam{position:absolute;inset:0;width:100%;height:100%}
 /* the screen: thin light with the dark behind it, hung from the edge the beam comes to */
 #words{position:absolute;right:3%;top:4%;bottom:46%;width:min(42%,680px);box-sizing:border-box;padding:10px 20px 14px;display:flex;flex-direction:column;gap:10px;pointer-events:auto;transform-origin:50% 100%;transform:perspective(1500px) rotateY(-7deg) rotateX(3deg);opacity:0;
@@ -50,8 +50,12 @@ body{font:17px/1.5 Georgia,"Iowan Old Style","Times New Roman",serif;color:var(-
 #ask{border-left:2px solid var(--lamp);padding:4px 0 4px 16px}#ask p{margin:0 0 10px}#answers{display:flex;flex-wrap:wrap;gap:8px}#answers .small{flex-basis:100%;margin:2px 0 0}#join a{color:var(--lamp)}
 #yes{border-color:var(--lamp)!important;color:var(--lamp)}
 #menu{position:absolute;top:14px;left:16px;z-index:2;pointer-events:auto;font-size:16px;text-align:left}
+#sound{position:absolute;top:14px;left:92px;z-index:2;pointer-events:auto;font-size:16px;padding:7px 12px;background:rgba(7,8,11,.4);border:1px solid var(--hair);border-radius:3px;cursor:pointer}#sound:hover{border-color:var(--lamp);color:var(--lamp)}#sound[aria-pressed=false]{color:var(--mute)}
+#over>#menu :is(#take,#forget){display:none}.found #over>#menu :is(#take,#forget){display:revert}
+:is(.searching,#top.searching):not(.drawn) #over :is(#menu summary,#sound){color:#2c2a33;text-shadow:none}:is(.searching,#top.searching):not(.drawn) #sound{background:var(--paper);border-color:rgba(44,42,51,.3)}:is(.searching,#top.searching):not(.drawn) #menu :is(button,a){background:rgba(7,8,11,.82);color:var(--ink)}:is(.searching,#top.searching):not(.drawn) #menu .logo{color:#2c2a33;filter:none}
 #menu summary{cursor:pointer;list-style:none;padding:8px 12px;color:var(--ink);text-shadow:0 1px 8px var(--night)}#menu summary::-webkit-details-marker{display:none}
 #menu .logo{display:block;width:212px;height:auto;margin:6px 2px 8px;color:var(--ink);filter:drop-shadow(0 1px 5px var(--night))}#menu .github{display:flex;align-items:center;gap:8px}#menu .github svg{width:17px;height:17px}#menu .github small{margin-left:auto;font-size:13px;color:var(--mute)}#menu div{display:grid;gap:6px;justify-items:stretch}#menu a{background:rgba(7,8,11,.55);border:1px solid var(--hair);border-radius:3px;padding:8px 14px;text-align:left;text-decoration:none}
 @media(max-aspect-ratio:11/10){#words{background-color:rgba(12,9,9,.34);left:12px;right:12px;width:auto;top:52%;bottom:max(12px,env(safe-area-inset-bottom));padding:8px 16px 14px;transform-origin:50% 0}#talk .hers{font-size:19px}.typing #words{top:55%}.typing :is(#words>header,#offers){display:none}}
 @media(max-height:560px) and (min-aspect-ratio:11/10){#words{top:2%;bottom:42%;width:46%;padding:4px 14px 8px;gap:4px}#words>#talk{min-height:0}#talk{gap:4px;mask-image:linear-gradient(transparent,#000 16px)}#talk .hers{font-size:16px;line-height:1.35}#offers{min-height:26px}#offers button{font-size:14px;padding:0 10px}#say{padding:5px 12px}#line button{padding:4px 14px}}
+@media(min-aspect-ratio:17/20) and (max-aspect-ratio:7/5){#words{left:auto;right:12px;width:min(50%,680px);top:46%;bottom:max(12px,env(safe-area-inset-bottom));padding:8px 16px 14px;transform-origin:50% 0}.typing #words{top:55%}}
 @media(prefers-reduced-motion:reduce){#pull span,#over,#calling,#lock,#search,#talk p,.cast #words,#words::after{transition:none;animation:none}}

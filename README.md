@@ -72,7 +72,7 @@ An open world needs a lot of people, and this is how we get them. Another face, 
 They come from large systems of ours: one that acts, one that speaks, and one that makes characters. None of them would fit in a web page. So we had them play her ahead of time, kept what came out, and left the systems at home. We call that baking. How those systems work stays with us for now. What they made of her is all here.
 
 - **Her acting.** 75 gestures in 22 attitudes. While she talks, minimum-jerk paths join one to the next, and inverse kinematics puts her hands where they belong. Interrupt her and she goes on from there.
-- **Her voice.** Any English sentence, in six emotions, with 25 kinds of sighs, laughs and hums to put between the words. It is source-filter synthesis, with small decision trees for timing and pitch and the CMU Pronouncing Dictionary for the sounds. There is no neural network in it.
+- **Her voice.** Any English sentence, in seven emotions, with 25 kinds of sighs, laughs and hums to put between the words. It is source-filter synthesis, with small decision trees for timing and pitch and the CMU Pronouncing Dictionary for the sounds. There is no neural network in it.
 - **Her looks.** She has over 600 bones, and more than half of them are in her face. Her shirt and skirt use pose-space deformation, with shapes for more than a hundred positions of her arms and legs, blended as she moves. Spring bones swing her hair and hems on top of that.
 
 ## How she understands you
@@ -132,7 +132,7 @@ The loading screen is a drawing of the real room. A pen writes the name, then sk
 | --- | --- |
 | Language | Reimers and Gurevych 2019 (Sentence-BERT) · Wang et al. 2020 (MiniLM) |
 | Conversation | Schegloff and Sacks 1973 · Clark 1996 · Altman and Taylor 1973 · Jourard 1971 · Brehm 1966 |
-| Voice | CMU ARCTIC · CMU Pronouncing Dictionary · EmoV-DB |
+| Voice | CMU ARCTIC · CMU Pronouncing Dictionary |
 | Gaze | Kendon 1967 · Argyle and Cook 1976 · Binetti et al. 2016 |
 | Movement and cloth | Flash and Hogan 1985 · Lewis, Cordner and Fong 2000 |
 | Sea | Hasselmann et al. 1973 (JONSWAP) · Tessendorf 2001 |
@@ -185,7 +185,7 @@ We count anonymous steps, like how many people answer her. Nothing you type or s
 - Black hole in the sky: [web-blackhole](https://github.com/theanandprasad/web-blackhole) by theanandprasad, MIT
 - Her body is based on SiroinoSotai by Siroino Works
 - Language model: paraphrase-MiniLM-L3-v2 by Nils Reimers and Iryna Gurevych, UKP Lab, Apache-2.0
-- Her voice is synthetic. It starts from public recordings of the speaker "slt" in CMU ARCTIC and is not that speaker's voice. How she sounds when she's glad, sad or angry was learned from two performers in EmoV-DB, which **may be used for non-commercial purposes only**.
+- Her voice is synthetic. It starts from public recordings of the speaker "slt" in CMU ARCTIC and is not that speaker's voice. How she sounds when she's glad, tender, sad, angry, afraid, disgusted or ashamed, and how she sighs and laughs, was learned from our own speech engine. No actor's recordings went into it.
 
 The full notices are in [NOTICE.txt](NOTICE.txt).
 
@@ -198,4 +198,4 @@ This demo is under [CC BY-NC 4.0](LICENSE). You may share it and change it, as l
 
 That covers what we made for the demo: the character, her voice, her movements, her lines, the bar and the code of the talk. It doesn't cover the full game, or the systems that made her, which are not in here.
 
-Parts by others keep their own terms. The player in `assets/` is under AGPL-3.0, for example, and the emotions in her voice come under EmoV-DB's own non-commercial terms. They are all in [NOTICE.txt](NOTICE.txt).
+Parts by others keep their own terms. The player in `assets/` is under AGPL-3.0, for example. They are all in [NOTICE.txt](NOTICE.txt).
